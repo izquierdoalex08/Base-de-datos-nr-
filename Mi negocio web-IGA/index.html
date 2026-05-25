@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi negocio web</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Georgia, Times, serif;
+            margin: 0; 
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background-color: CadetBlue;
+            padding: 35px; 
+            text-align: center;
+            color: white;
+            width: 100%;
+            /* Borde CadetBlue abajo del encabezado */
+            border-bottom: 5px solid Teal; 
+        }
+        header h1 {
+            font-size: 55px; 
+            margin: 0;
+        }
+        /* Nueva ubicación y estilo de la barra de navegación */
+        nav.menu-principal {
+            background-color: DarkSlateBlue; 
+            width: 100%;             
+            padding: 10px 20px;
+            border-bottom: 1px solid #c2d6e6;
+        }
+        nav.menu-principal ul {
+            list-style: none;       
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: row; /* Cambio a horizontal */
+            justify-content: center;
+        }
+        nav.menu-principal li {
+            margin: 0 15px;    
+        }
+
+        nav.menu-principal a {
+            text-decoration: none;  
+            color: White;
+            font-weight: bold;
+            display: block;         
+            padding: 10px;
+            transition: 0.3s;
+        }
+
+        nav.menu-principal a:hover {
+            background-color: Lavender; /* Rosa un poco más fuerte al pasar el mouse */
+            border-radius: 5px;
+        }
+
+        .contenedor-principal {
+            display: flex;
+            flex: 1; 
+            flex-direction: column; /* Cambio para que el main ocupe el ancho total */
+        }
+
+        main {
+            flex: 1;                
+            padding: 40px;
+        }
+
+        footer {
+            background-color: CadetBlue ;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            width: 100%;
+            /* Borde CadetBlue arriba del footer */
+            border-top: 5px solid Teal;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logonegocio.PNG" alt="Logo de Infinident" style="width: 250px; vertical-align: middle;">
+        <h1 style="display: inline; vertical-align: middle; font-size: 55px;">Infinident</h1>
+    </header>
+
+    <nav class="menu-principal">
+        <ul>
+            <li> <a href="index.html"> Inicio </a> </li>
+            <li> <a href="odontologos.html"> Odontólogos </a></li>
+            <li> <a href="pacientes.html"> Pacientes </a></li>
+            <li> <a href="citas.html"> Citas </a></li>
+            <li> <a href="recetas.html"> Recetas </a></li>
+            <li> <a href="historial.html"> Historial </a></li>
+            <li> <a href="pagos.html"> Pagos </a></li>
+            <li> <a href="inventario.html"> Inventario </a></li>
+        </ul> 
+    </nav>
+
+    <div class="contenedor-principal">
+        <main>
+            <section style="background-color: AliceBlue; padding: 30px; border-radius: 8px; border-left: 8px solid CadetBlue;">
+                <h2 style="border-bottom: 2px solid DarkSlateBlue; display: inline-block; padding-bottom: 10px; margin-bottom: 15px;"> Bienvenid@ a Infinident: Health & Esthetics</h2>
+                <p> El sitio web del consultorio dental.</p>
+                <h3> Horarios de atención </h3>
+                <p> > Lunes a Viernes: 09:00 AM – 08:00 PM < </p>
+                <p> > Sábados: 10:00 AM – 02:00 PM < </p>
+                <p> > Domingos: Cerrado < </p>
+                <h3> Servicios Destacados </h3>
+                <ul>
+                    <li> Odontología Estética: Diseño de sonrisa, blanqueamiento dental láser y carillas de porcelana. </li>
+                    <li> Ortodoncia Avanzada: Brackets convencionales, estéticos e Invisalign (alineadores invisibles). </li>
+                    <li> Endodoncia: Tratamientos de conducto sin dolor con tecnología rotatoria. </li>
+                    <li> Implantología: Reemplazo de piezas dentales con pernos de titanio de alta durabilidad. </li>
+                    <li> Odontopediatría: Atención especializada para niños en un ambiente amigable. </li>
+                </ul>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p> ©2026 Izquierdo Gaytan Alexander | 24308051280852 | 4°J | Programación</p> 
+    </footer>
+</body>
+</html>
